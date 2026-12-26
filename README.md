@@ -1,230 +1,49 @@
-<div align="center">
-
-# Hi there, I'm Biki Kalita 👋
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=AI+Engineer;Machine+Learning+Researcher;Deep+Learning+Enthusiast;Neuro-Symbolic+AI+Explorer;Open+Source+Contributor" />
-
-<img src="https://komarev.com/ghpvc/?username=Biki989&label=Profile+Views&color=0e75b6&style=flat"/>
-
-</div>
-
----
-
-# 💫 About Me
-
-```python
-class Biki():
-
-    def __init__(self):
-        self.name = "Biki Kalita"
-        self.role = "AI & ML Engineer"
-        self.location = "Assam, India"
-
-        self.languages = [
-            "Python",
-            "C++",
-            "Java",
-            "JavaScript"
-        ]
-
-        self.interests = [
-            "Machine Learning",
-            "Deep Learning",
-            "Computer Vision",
-            "NLP",
-            "Neuro Symbolic AI",
-            "MLOps"
-        ]
-
-        self.current_goal = "Building AI systems that solve real-world problems"
-
-me = Biki()
-```
-
----
-
-# 🚀 Tech Stack
-
-### Languages
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,javascript,html,css,sql"/>
-
-</p>
-
-### AI / ML
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow"/>
-
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv"/>
-
-</p>
-
-### Backend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs"/>
-
-</p>
-
-### Database
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb"/>
-
-</p>
-
-### Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux"/>
-
-</p>
-
----
-
-# 📈 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Biki989&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Biki989&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Biki989&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Biki989&theme=tokyonight&no-frame=true&row=2&column=4"/>
-
-</div>
-
----
-
-# 📊 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Biki989&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Biki989/Biki989/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
-# 📌 Current Focus
-
-- 🧠 Neuro-Symbolic AI
-
-- 🤖 Building Small Language Models
-
-- 📚 Deep Learning Research
-
-- 📄 Writing Research Papers
-
-- ⚡ Open Source Contributions
-
----
-
-# 📂 Featured Projects
-
-### 🌱 Graph Greener
-Generate realistic GitHub contribution graphs automatically.
-
----
-
-### 🧠 Neuro-Symbolic SLM
-Research project combining symbolic reasoning with neural language models.
-
----
-
-### 🍽️ AI Food Nutrition Detector
-Computer Vision + NLP powered nutrition and allergy detection.
-
----
-
-### 🚛 Procurement Fraud Detection
-Machine Learning powered invoice fraud detection and freight prediction.
-
----
-
-# 🌍 Connect with Me
-
-<p align="center">
-
-<a href="https://github.com/Biki989">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://linkedin.com/in/YOUR_LINK">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-</p>
-
----
-
-# 💻 Coding Activity
-
-<!--START_SECTION:waka-->
-Coming Soon...
-<!--END_SECTION:waka-->
-
----
-
-# 🎵 Spotify
-
-[![Spotify](https://spotify-github-profile.vercel.app/api/view?uid=YOUR_ID&cover_image=true&theme=default)](https://spotify-github-profile.vercel.app/api/view?uid=YOUR_ID)
-
----
-
-# ✨ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
-
-<div align="center">
-
-### ⚡ "Building intelligent systems that make an impact."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B2FF7&height=120&section=footer"/>
-
-</div>
+[![Biki Kalita, AI and ML engineer based in Assam, India](./assets/valley.svg)](https://beyond-the-observable.vercel.app/)
+
+I build machine learning models and test how well they handle unfamiliar data. &nbsp; [Portfolio ↗](https://beyond-the-observable.vercel.app/)
+
+## Machine learning & applied statistics
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/Biki989/Lumina-Scratch"><img src="./assets/lumina.svg" width="100%" alt="" /></a>
+  <p><strong><a href="https://github.com/Biki989/Lumina-Scratch">Lumina-Scratch</a></strong> · <a href="https://github.com/Biki989/Lumina-Scratch/blob/main/src/model.py">Model&nbsp;↗</a></p>
+  <p>I built a transformer in PyTorch that writes one character at a time. Pick a layer and a head to see its attention map.</p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/Biki989/ficov1"><img src="./assets/fico.svg" width="100%" alt="" /></a>
+  <p><strong><a href="https://github.com/Biki989/ficov1">FICO</a></strong> · <a href="https://ficov1.vercel.app/">Demo&nbsp;↗</a></p>
+  <p>FICO turns offline pond surveys into fish production estimates for Assam. The demo pairs each estimate with a confidence interval using synthetic data.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/Biki989/MRI-Brain-Tumour-Detection"><img src="./assets/mri.svg" width="100%" alt="" /></a>
+  <p><strong><a href="https://github.com/Biki989/MRI-Brain-Tumour-Detection">Brain MRI</a></strong> · <a href="https://github.com/Biki989/MRI-Brain-Tumour-Detection/blob/main/Showcase.ipynb">Notebook&nbsp;↗</a></p>
+  <p>I combined brain tumour classification and segmentation in one pipeline. Compare Grad-CAM heatmaps with regions where the models disagree.</p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/Biki989/Geo-Tech"><img src="./assets/geo.svg" width="100%" alt="" /></a>
+  <p><strong><a href="https://github.com/Biki989/Geo-Tech">Geo-Tech</a></strong> · <a href="https://github.com/Biki989/Geo-Tech/blob/main/results/all_metrics_compiled.csv">Results&nbsp;↗</a></p>
+  <p>I tested soil bearing capacity models on unseen 50° slopes. For double footings, the best R² fell from 0.998 on a random split to 0.853.</p>
+</td>
+</tr>
+</table>
+
+## Browser games
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://veilfall-nine.vercel.app/"><img src="./assets/veilfall.svg" width="100%" alt="Play Veilfall" /></a>
+  <p><strong><a href="https://veilfall-nine.vercel.app/">Veilfall</a></strong> · <a href="https://veilfall-nine.vercel.app/">Play&nbsp;↗</a></p>
+  <p>Ride through Aether Vale under a full moon. Follow 21 km of connected trails through villages, over mountain passes and out to the coast.</p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://last-light-swart-mu.vercel.app/"><img src="./assets/last-light.svg" width="100%" alt="Play Last Light" /></a>
+  <p><strong><a href="https://last-light-swart-mu.vercel.app/">Last Light</a></strong> · <a href="https://last-light-swart-mu.vercel.app/">Play&nbsp;↗</a></p>
+  <p>Explore a lakeside garden at sunset and photograph three butterflies. Take your time framing each shot as they move between the flowers.</p>
+</td>
+</tr>
+</table>
